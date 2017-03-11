@@ -4,9 +4,8 @@ scene 1.0
 evening again he calls she picks up but its get switched off.]
 while heading back to home she lost her phone.
 projoth keeps calling but it will be switched off ..
-next day sanjana calls on her phone some picks up and says madam i got this phone on road, is this yours?
-okay then tomorrow evening i will return yu the phone coz im goin to mysore,today evening i will return, you come to pizza hut i will return your phone.
-later he calls it will be ringing
+night she thought of inform projoth that she has lost her phone but she dont remember his new phone number since he recently changed his number.
+(sanjana calls on her number at 9:30)
 ಸಂಜನಾ : ಹಲೋ ಯಾರ್ ಮಾತಾಡ್ತಿರೋದು?  
 ಉಳ್ಳಾಗಡ್ಡಿ : ಹಲೋ ನಾನ್ ರೀ ಉಳ್ಳಾಗಡ್ಡಿ , ನೀವ್ ಯಾರು ಅಂತ ಗೊತ್ತಾಗಲಿಲ್ರೀ !!!
 ಸಂಜನಾ : ನನ್ ಹೆಸರು ಸಂಜನಾ ಅಂತ ? ನೋಡಿ ಇದು ನನ್  ಫೋನ್ , ಪ್ಲೀಸ್ ನನ್ ಫೋನ್  ವಾಪಾಸ್ ಕೊಡಿ , ಅದ್ರಲ್ಲಿ important  contacts  ಮತ್ತೆ documents ಇದಾವೆ. ಇಲ್ಲ ಅಂದ್ರೆ police ಕಂಪ್ಲೇಟ್ ಕೊಡ್ಬೇಕಾಗುತ್ತೆ !!
