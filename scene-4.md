@@ -1,8 +1,15 @@
 ಧೃಶ್ಯ ೪
 
 [Prajoth will be sitting in police station investigation room] 
-
-Inspector: ಹೇಳೋ ಯಾಕೋ ಆ ಹುಡ್ಗಿನ ಸಾಯಿಸಿದೇ, ಏನ್ ಮಾಡಿದ್ಳು ಅವಳು ನಿನಗೆ . ಪ್ರೀತಿ ಪ್ರೇಮ ಅಂತ ಹುಡುಗಿ ತಲೆ ಕೆಡ್ಸತಿರ  ತೀಟೆ ತಿರಿಸ್ಕೊಳಕೆ ಒಪೆಧೇ ಇದ್ಧರೆ ಸಾಯಿಸ್ಬಿಡ್ತಿರಾ ಅಲ್ಲ ನನ್ ಮಕ್ಕಳ, ಈ ಜನರೇಶನ್ ಹುಡಗುರೆಲೆ ಅಷ್ಟೇ . 
+Inspector: eno inn hesaru? 
+prajoth : prajoth sir,
+Inspector : en kelsa madkonddidiya ?
+prajoth : enu illa..
+Inspector : andre kaali poli thara suttkond iddiya ?
+prajoth : haagenilla sir.
+Inspector : andegro nimmanthorna hudgiru luv madtare , paapa decent agi  odkondu , appa amma helid  maath kelkondu , naan aythu nan kelsa aythu annno hudgurge yav hudginu love madala.
+ale khali poli thara suthkondu , appa amma duddalli shoki madkond iro ninnnathvrge adeng beeltaro ?
+sari... ಹೇಳೋ ಯಾಕೋ ಆ ಹುಡ್ಗಿನ ಸಾಯಿಸಿದೇ, ಏನ್ ಮಾಡಿದ್ಳು ಅವಳು ನಿನಗೆ . ಪ್ರೀತಿ ಪ್ರೇಮ ಅಂತ ಹುಡುಗಿ ತಲೆ ಕೆಡ್ಸತಿರ  ತೀಟೆ ತಿರಿಸ್ಕೊಳಕೆ ಒಪೆಧೇ ಇದ್ಧರೆ ಸಾಯಿಸ್ಬಿಡ್ತಿರಾ ಅಲ್ಲ ನನ್ ಮಕ್ಕಳ, ಈ ಜನರೇಶನ್ ಹುಡಗುರೆಲೆ ಅಷ್ಟೇ . 
 
 Prajoth: ಸರ್ ನೀವು ಅನ್ಕೊಂಡಂಗೆ ನಾನು ಸಂಜನನ ಸಾಯಿಸಿಲ್ಲ ಸರ್, ನಾನು ಅವಳು ಒಬ್ರುನೊಬ್ರು ಪ್ರಾಣಕ್ಕಿಂತ ಹೆಚ್ಚಾಗಿ ಲವ್ ಮಾಡ್ತಿಧ್ವಿ 
 
